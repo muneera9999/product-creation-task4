@@ -1,0 +1,429 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* creation_request
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-03 07:09+0000\n"
+"PO-Revision-Date: 2025-12-03 07:09+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.inherit_hr_view_department_form
+msgid ""
+"<span class=\"oe_inline o_form_label mr-3 ml-5 oe_edit_only\">/\n"
+"                                </span>"
+msgstr ""
+
+#. module: creation_request
+#: model:mail.activity.type,name:creation_request.product_mail_activity_data_to_do
+msgid "A Faire"
+msgstr ""
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_template__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.inherit_hr_view_department_form
+msgid "Activity deadlines"
+msgstr ""
+
+#. module: creation_request
+#: model:ir.model.fields.selection,name:creation_request.selection__product_circuit_validation__state__approved
+msgid "Approved"
+msgstr "مقبول"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "Are you sure you want to draft this creation request? ?"
+msgstr "هل أنت متأكد أنك تريد إعادة هذا طلب الإنشاء إلى مسودة؟"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "Are you sure you want to forward this creation request ?"
+msgstr "هل أنت متأكد أنك تريد تحويل/إرسال طلب الإنشاء هذا؟"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "Are you sure you want to reject this creation request? ?"
+msgstr "هل أنت متأكد أنك تريد رفض طلب الإنشاء هذا؟"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_product__can_validate_product
+#: model:ir.model.fields,field_description:creation_request.field_product_template__can_validate_product
+msgid "Can Validate Product"
+msgstr "يمكن التحقق/التحقق من المنتج"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_hr_department__can_apply_activity_deadlines
+msgid "Can he apply the deadlines for activities"
+msgstr "هل يمكنه تطبيق المواعيد النهائية للأنشطة؟"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_refused_validation_form
+msgid "Canceled"
+msgstr "ملغى"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_hr_department__circuit_ids
+#: model:ir.model.fields,field_description:creation_request.field_product_product__product_circuit_validation_ids
+#: model:ir.model.fields,field_description:creation_request.field_product_template__product_circuit_validation_ids
+#: model_terms:ir.ui.view,arch_db:creation_request.inherit_hr_view_department_form
+msgid "Circuit of validation"
+msgstr "مسار التحقق"
+
+#. module: creation_request
+#: model:ir.model,name:creation_request.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات "
+
+#. module: creation_request
+#: model:ir.actions.act_window,name:creation_request.action_creation_request_setting
+msgid "Configuration Product"
+msgstr "إعدادات المنتج"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit__create_uid
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__create_uid
+#: model:ir.model.fields,field_description:creation_request.field_product_refused_validation__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit__create_date
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__create_date
+#: model:ir.model.fields,field_description:creation_request.field_product_refused_validation__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_hr_department__activity_deadlines_number
+msgid "Deadlines"
+msgstr "المواعيد النهائية"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_res_config_settings__creation_default_department_id
+#: model_terms:ir.ui.view,arch_db:creation_request.creation_request_setting_form_view
+msgid "Default department"
+msgstr "القسم الافتراضي"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit__department_id
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__department_id
+#: model:ir.model.fields,field_description:creation_request.field_product_product__department_id
+#: model:ir.model.fields,field_description:creation_request.field_product_template__department_id
+msgid "Department"
+msgstr "القسم"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "Dismiss"
+msgstr "رفض"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit__display_name
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__display_name
+#: model:ir.model.fields,field_description:creation_request.field_product_refused_validation__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "Do you really want to validate this creation request? ?"
+msgstr "هل أنت متأكد أنك تريد اعتماد طلب الإنشاء هذا؟"
+
+#. module: creation_request
+#: model:ir.model.fields.selection,name:creation_request.selection__product_template__state__draft
+msgid "Draft"
+msgstr "مسوده"
+
+#. module: creation_request
+#: model:ir.model.fields.selection,name:creation_request.selection__product_circuit__role__end_validator
+#: model:ir.model.fields.selection,name:creation_request.selection__product_circuit_validation__role__end_validator
+msgid "Final validator"
+msgstr "المعتمد النهائي"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_product__has_already_approved
+#: model:ir.model.fields,field_description:creation_request.field_product_template__has_already_approved
+msgid "Has Already Approved"
+msgstr "سبق الموافقة عليه"
+
+#. module: creation_request
+#: model:ir.model,name:creation_request.model_hr_department
+msgid "Hr department"
+msgstr "قسم الموارد البشرية"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit__id
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__id
+#: model:ir.model.fields,field_description:creation_request.field_product_refused_validation__id
+msgid "ID"
+msgstr ""
+
+#. module: creation_request
+#: model:ir.model.fields,help:creation_request.field_product_template__active
+msgid ""
+"If unchecked, it will allow you to hide the product without removing it."
+msgstr "عند إلغاء تحديده، يمكنك إخفاء المنتج دون حذفه. "
+
+#. module: creation_request
+#. odoo-python
+#: code:addons/creation_request/models/product_request.py:0
+#, python-format
+msgid "La création de produit a été approuvée avec succès."
+msgstr "تمت الموافقة على إنشاء المنتج بنجاح."
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit__write_uid
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__write_uid
+#: model:ir.model.fields,field_description:creation_request.field_product_refused_validation__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit__write_date
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__write_date
+#: model:ir.model.fields,field_description:creation_request.field_product_refused_validation__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_hr_department__quorum_number_max
+msgid "Maximum quorum number"
+msgstr "أقصى عدد للنصاب"
+
+#. module: creation_request
+#: model:ir.ui.menu,name:creation_request.creation_request_menui
+msgid "New product"
+msgstr "منتج جديد"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_hr_department__quorum_number
+msgid "Number of quorum"
+msgstr "عدد النصاب"
+
+#. module: creation_request
+#: model_terms:ir.actions.act_window,help:creation_request.product_request_act_window
+msgid "Please click here to request a new Product."
+msgstr "يرجى النقر هنا لطلب منتج جديد."
+
+#. module: creation_request
+#: model:ir.model.fields,help:creation_request.field_hr_department__quorum_number
+msgid ""
+"Please enter the minimum number of validations required. Nb: This number "
+"must be less than or equal to the quorum maci total"
+msgstr ""
+"يرجى إدخال الحد الأدنى لعدد عمليات التحقق المطلوبة."
+"ملاحظة: يجب أن يكون هذا العدد أقل من أو يساوي الحد الأقصى للنصاب الإجمالي."
+
+
+#. module: creation_request
+#: model:ir.model.fields,help:creation_request.field_hr_department__activity_deadlines_number
+msgid ""
+"Please provide the deadlines for the activities generated for this step. Nb:"
+" This number must be greater than or equal to zero"
+msgstr ""
+"يرجى تحديد المواعيد النهائية للأنشطة المُنشأة لهذه الخطوة."
+"ملاحظة: يجب أن يكون هذا العدد أكبر من أو يساوي الصفر."
+
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.creation_request_setting_form_view
+msgid ""
+"Please select the default department/service for\n"
+"                                the product validation circuit please"
+msgstr ""
+"يرجى اختيار القسم/الخدمة الافتراضية لمسار تحقق المنتج من فضلك."
+
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__product_id
+#: model:ir.model.fields,field_description:creation_request.field_product_refused_validation__product_id
+msgid "Product"
+msgstr "المنتج"
+
+#. module: creation_request
+#: model:ir.model,name:creation_request.model_product_circuit_validation
+msgid "Product Circuit of validation"
+msgstr "مسار تحقق المنتج"
+
+#. module: creation_request
+#: model:ir.model,name:creation_request.model_product_circuit
+msgid "Product circuit"
+msgstr "مسار المنتج"
+
+#. module: creation_request
+#: model:ir.model,name:creation_request.model_product_refused_validation
+msgid "Product refused validation"
+msgstr "رفض تحقق المنتج"
+
+#. module: creation_request
+#: model:ir.model,name:creation_request.model_product_template
+msgid "Product request"
+msgstr "طلب منتج"
+
+#. module: creation_request
+#: model:ir.actions.act_window,name:creation_request.product_request_act_window
+#: model:ir.ui.menu,name:creation_request.creation_request_menu
+#: model_terms:ir.ui.view,arch_db:creation_request.product_request_tree_view
+msgid "Products"
+msgstr "المنتجات"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_refused_validation_form
+msgid "Provide a reason for refusal"
+msgstr "أذكر سبب الرفض"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "Put in draft"
+msgstr "وضع في المسودة"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_hr_department__quorum
+#: model_terms:ir.ui.view,arch_db:creation_request.inherit_hr_view_department_form
+msgid "Quorum"
+msgstr "نصاب"
+
+#. module: creation_request
+#. odoo-python
+#: code:addons/creation_request/models/department.py:0
+#, python-format
+msgid "Quorum must be a positive number (%s)"
+msgstr "يجب أن يكون النصاب رقمًا موجبًا (%s)"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_refused_validation__reason
+#: model_terms:ir.ui.view,arch_db:creation_request.product_refused_validation_form
+msgid "Reason"
+msgstr "السبب"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit__name
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__name
+msgid "Reference"
+msgstr "مرجع"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_refused_validation_form
+msgid "Refuse"
+msgstr "رففض"
+
+#. module: creation_request
+#. odoo-python
+#: code:addons/creation_request/models/product_request.py:0
+#, python-format
+msgid "Refuse the creation of a product"
+msgstr "رفض إنشاء منتج"
+
+#. module: creation_request
+#: model:ir.model.fields.selection,name:creation_request.selection__product_circuit_validation__state__refused
+#: model_terms:ir.ui.view,arch_db:creation_request.product_refused_validation_form
+msgid "Refused"
+msgstr "مرفوض"
+
+#. module: creation_request
+#. odoo-python
+#: code:addons/creation_request/models/product_request.py:0
+#, python-format
+msgid "Refuser la création d'un produit"
+msgstr "رفض إنشاء منتج"
+
+#. module: creation_request
+#: model:ir.model.fields.selection,name:creation_request.selection__product_template__state__rejected
+msgid "Rejected"
+msgstr "مرفوض"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.inherit_hr_view_department_form
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "Role"
+msgstr "دور"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_request_tree_view
+msgid "Selling price"
+msgstr "سعر البيع"
+
+#. module: creation_request
+#: model:ir.model.fields.selection,name:creation_request.selection__product_template__state__sent
+msgid "Sent"
+msgstr "مرسَل"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.inherit_hr_view_department_form
+msgid "Set a deadline on activities"
+msgstr "تحديد موعد نهائي للأنشطة"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_product__state
+#: model:ir.model.fields,field_description:creation_request.field_product_template__state
+msgid "State"
+msgstr "الحاله"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__state
+#: model_terms:ir.ui.view,arch_db:creation_request.product_request_tree_view
+msgid "Status"
+msgstr "الحالة"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "Submit the creation request"
+msgstr "تقديم طلب الإنشاء"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit__user_id
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__user_id
+#: model_terms:ir.ui.view,arch_db:creation_request.inherit_hr_view_department_form
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "User"
+msgstr "المستخدم"
+
+#. module: creation_request
+#: model:ir.model.fields.selection,name:creation_request.selection__product_template__state__validated
+msgid "Valid"
+msgstr "صالح"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "Validate"
+msgstr "اعتماد"
+
+#. module: creation_request
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit__role
+#: model:ir.model.fields,field_description:creation_request.field_product_circuit_validation__role
+msgid "Validation Profile"
+msgstr "صفحة التحقق"
+
+#. module: creation_request
+#: model_terms:ir.ui.view,arch_db:creation_request.product_template_only_form_inherit_view
+msgid "Validation circuit"
+msgstr "مسار التحقق"
+
+#. module: creation_request
+#: model:ir.model.fields.selection,name:creation_request.selection__product_circuit__role__validator
+#: model:ir.model.fields.selection,name:creation_request.selection__product_circuit_validation__role__validator
+msgid "Validator"
+msgstr "المُعتمِد"
+
+#. module: creation_request
+#. odoo-python
+#: code:addons/creation_request/models/department.py:0
+#: code:addons/creation_request/models/department.py:0
+#, python-format
+msgid ""
+"You must put a minimum number of validators, not greater than the number of "
+"assigned users (%s)"
+msgstr ""
+"يجب وضع حد أدنى للمحققين، لا يتجاوز عدد المستخدمين المعينين (%s)"
